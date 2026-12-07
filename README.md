@@ -1,14 +1,71 @@
-LADA Alfajores es una página web desarrollada para simular una tienda online de alfajores. El proyecto presenta los productos disponibles, permite visualizar un carrito de compras y cuenta con una sección de contacto. 
-El objetivo principal es aplicar los conocimientos adquiridos durante la cursada en el desarrollo de una página web utilizando HTML y CSS, manteniendo una estructura clara, organizada y adaptable.
+# 🍫 LADA – Alfajores Artesanales
 
-SECCIONES
-Inicio: presentación de la tienda y muestra de los productos.
-Carrito: sección destinada a los productos seleccionados para la compra.
-Contacto: formulario para enviar consultas, reclamos o mensajes.
-Tecnologías utilizadas
-HTML5
-CSS3
-Google Fonts
-    
-AUTOR
-Proyecto realizado por Joaquín Lizarraga.
+Tienda web de alfajores artesanales desarrollada como proyecto final del curso de Frontend de Talento Tech.
+
+## 🌐 Demo del proyecto
+
+[Visitar tienda LADA](https://joacolizar.github.io/LADA-Alfajores/)
+
+## 🚀 Funcionalidades
+
+- Renderizado dinámico de productos desde un archivo JSON.
+- Peticiones asincrónicas mediante Fetch API.
+- Manipulación del DOM.
+- Carrito de compras interactivo.
+- Aumento y disminución de cantidades.
+- Eliminación de productos.
+- Cálculo automático de subtotales y precio total.
+- Persistencia de datos mediante LocalStorage.
+- Contador del carrito sincronizado entre páginas.
+- Formulario de contacto con validaciones personalizadas.
+- Ventanas de confirmación personalizadas.
+- Notificaciones dinámicas.
+- Animaciones y transiciones en botones.
+- Diseño responsive.
+
+## 🛠️ Tecnologías utilizadas
+
+- HTML5
+- CSS3
+- JavaScript ES6+
+- JSON
+- Fetch API
+- LocalStorage
+- Git y GitHub
+- GitHub Pages
+
+## 📚 Conceptos aplicados
+
+- Programación modular.
+- Separación de responsabilidades.
+- Import y export.
+- Arrow functions.
+- Manejo de eventos.
+- Programación asincrónica con async/await.
+- Manejo de excepciones con try/catch.
+- Métodos de arreglos.
+- Diseño y experiencia de usuario (UI/UX).
+
+## 💻 Ejecución local
+
+1. Clonar el repositorio.
+2. Abrir el proyecto en Visual Studio Code.
+3. Ejecutar index.html mediante Live Server.
+
+## 🔮 Próximas mejoras
+
+- Carrusel automático de imágenes.
+- Integración con WhatsApp.
+- Envío de pedidos mediante WhatsApp.
+- Envío real de correos electrónicos.
+- Mejoras en la experiencia de compra.
+
+Actualmente, el formulario de contacto realiza validaciones, pero no envía correos electrónicos.
+
+## 👨‍💻 Autor
+
+**Joaquín Lizarraga**
+
+Estudiante De Licenciatura en Sistemas – UNLP.
+
+[Perfil de GitHub](https://github.com/joacolizar)
