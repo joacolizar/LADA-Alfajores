@@ -11,4 +11,4 @@ CSS3
 Google Fonts
     
 AUTOR
-Proyecto realizado por Joaquín Lizárraga.
+Proyecto realizado por Joaquín Lizarraga.
