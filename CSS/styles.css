@@ -1,10 +1,10 @@
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-html{
+html {
     font-size: 62.5%;
 }
 
@@ -48,7 +48,7 @@ header {
 }
 
 .div-logo img {
-    height: 100px; 
+    height: 100px;
     width: auto;
     display: block;
 }
@@ -63,7 +63,7 @@ header {
 
 .header-nav a {
     text-decoration: none;
-    color: white; 
+    color: white;
     font-weight: 600;
     font-size: 1.6rem;
 }
@@ -79,7 +79,7 @@ header {
     height: auto;
     display: block;
     border-radius: 8px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
 }
 
 main {
@@ -88,7 +88,7 @@ main {
     padding-bottom: 5rem;
 }
 
-h1{
+h1 {
     font-size: 3rem;
     font-weight: 800;
     line-height: 1.15;
@@ -96,7 +96,7 @@ h1{
     margin: 3rem 0;
 }
 
-h2{
+h2 {
     color: black;
     font-size: 2.4rem;
     font-weight: 700;
@@ -119,13 +119,14 @@ h2{
     scroll-snap-type: x mandatory;
     padding-bottom: 1rem;
 }
+
 .contenedor-tarjetas .card {
-    flex: 0 0 350px;          
-    scroll-snap-align: start;   
-    background-color: white; 
+    flex: 0 0 350px;
+    scroll-snap-align: start;
+    background-color: white;
     padding: 1.5rem;
     border-radius: 8px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.05); 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
 }
 
 .card img {
@@ -143,13 +144,13 @@ h2{
     margin-bottom: 1rem;
 }
 
-.btn{
+.btn {
     border: none;
     font-size: 1.6rem;
     font-weight: bold;
-    padding: 1.6;
+    padding: 1.6rem;
     border-radius: 1rem;
-
+    cursor: pointer;
 }
 
 .carrito-vacio {
@@ -168,30 +169,34 @@ h2{
     font-size: 2rem;
 }
 
-.seccion-contacto { 
-    padding: 2rem 0 5rem; 
-} 
-.formulario-contacto { 
-    background-color: white; 
-    max-width: 700px; 
-    margin: 3rem auto 0; 
-    padding: 3rem; 
-    border-radius: 8px; 
+.seccion-contacto {
+    padding: 2rem 0 5rem;
+}
+
+.formulario-contacto {
+    background-color: white;
+    max-width: 700px;
+    margin: 3rem auto 0;
+    padding: 3rem;
+    border-radius: 8px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-    display: flex; 
-    flex-direction: column; 
-    gap: 2rem; 
-} 
-.campo-formulario { 
-    display: flex; 
-    flex-direction: column; 
-    gap: 0.8rem; 
-} 
-.campo-formulario label { 
-    font-weight: 600; 
-    font-size: 1.6rem; 
-} 
-.campo-formulario input, 
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.campo-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.campo-formulario label {
+    font-weight: 600;
+    font-size: 1.6rem;
+}
+
+.campo-formulario input,
 
 .campo-formulario textarea {
     font-family: 'Inter', sans-serif;
@@ -203,18 +208,21 @@ h2{
     resize: none;
     overflow-y: auto;
 }
-.campo-formulario input:focus, 
 
-.campo-formulario textarea:focus { 
-    border-color: black; 
-} 
+.campo-formulario input:focus,
+
+.campo-formulario textarea:focus {
+    border-color: black;
+}
+
 .campo-formulario textarea {
     resize: none;
     overflow-y: auto;
 }
-.formulario-contacto .btn { 
-    align-self: center; 
-    cursor: pointer; 
+
+.formulario-contacto .btn {
+    align-self: center;
+    cursor: pointer;
 }
 
 footer {
@@ -226,3 +234,347 @@ footer {
     text-align: center;
 }
 
+@media (max-width: 768px) {
+
+    /* 1. Forzar el Header a formato columna */
+    .header-inner {
+        flex-direction: column !important;
+        /* Obliga a que el menú baje debajo del logo */
+        align-items: center;
+        width: 100%;
+        gap: 1.5rem;
+    }
+
+    /* Achicamos un poco el logo solo en celulares para ganar espacio */
+    .div-logo img {
+        height: 75px;
+    }
+
+    .header-nav ul {
+        gap: 1.5rem;
+        flex-wrap: wrap;
+        /* Si los links son muy anchos, pasan a la línea de abajo */
+        justify-content: center;
+        padding: 0;
+    }
+
+    header {
+        padding-top: 3rem;
+        padding-bottom: 9rem;
+    }
+
+    /* 2. Ajustar la superposición del Banner */
+    .banner-relleno {
+        margin-top: -4rem;
+    }
+
+    /* 3. Textos proporcionales a pantallas chicas */
+    h1 {
+        font-size: 2.4rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    /* 4. Tarjetas ajustadas al celular */
+    .contenedor-tarjetas .card {
+        flex: 0 0 280px;
+    }
+
+    /* 5. Ajustes generales de relleno */
+    .formulario-contacto {
+        padding: 2rem;
+    }
+
+    .carrito-vacio {
+        padding: 3rem 1.5rem;
+    }
+}
+
+/* PRODUCTOS DEL CARRITO */
+
+.producto-carrito {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    width: 100%;
+    padding: 2rem;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    background-color: white;
+}
+
+.producto-carrito img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.info-producto-carrito {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: left;
+}
+
+.controles-cantidad {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.btn-aumentar,
+.btn-disminuir {
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    width: 32px;
+    height: 32px;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+.btn-eliminar {
+    background: none;
+    border: none;
+    color: #b83232;
+    cursor: pointer;
+    align-self: flex-start;
+    font-size: 1.4rem;
+}
+
+.subtotal-producto {
+    text-align: right;
+}
+
+.subtotal-producto strong {
+    font-size: 2rem;
+}
+
+.btn-vaciar {
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    border-radius: 6px;
+    padding: 1.2rem 2rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-vaciar:hover {
+    background-color: black;
+    color: white;
+}
+
+@media (max-width: 768px) {
+
+    .producto-carrito {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .producto-carrito img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .info-producto-carrito {
+        align-items: center;
+        text-align: center;
+    }
+
+    .btn-eliminar {
+        align-self: center;
+    }
+
+    .subtotal-producto {
+        text-align: center;
+    }
+
+    .carrito-vacio {
+        padding: 2rem 1rem;
+    }
+}
+
+/* Aviso de producto agregado */
+.notificacion {
+    position: fixed;
+    top: 12px;
+    right: auto;
+    background-color: #171717;
+    color: white;
+    padding: 1.5rem 2rem;
+    border: 1px solid #b99551;
+    border-radius: 8px;
+    font-size: 1.4rem;
+    font-weight: 600;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.22);
+    z-index: 1000;
+    width: max-content;
+    max-width: calc(100% - 24px);
+}
+
+/* Validaciones junto a cada campo */
+.campo-formulario.con-error {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 160px);
+    align-items: center;
+    column-gap: 1.2rem;
+}
+
+.campo-formulario.con-error label {
+    grid-column: 1 / -1;
+}
+
+.campo-formulario.con-error input,
+.campo-formulario.con-error textarea {
+    width: 100%;
+    min-width: 0;
+    border-color: #b4232a;
+}
+
+.error-campo {
+    color: #b4232a;
+    font-size: 1.3rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.estado-formulario {
+    color: #247346;
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+.estado-formulario:empty {
+    display: none;
+}
+
+/* Botón volver a la tienda */
+.btn-volver {
+    display: inline-block;
+    background-color: #171717;
+    color: white;
+    text-decoration: none;
+    border: 1px solid #171717;
+    padding: 1.3rem 2.4rem;
+    border-radius: 6px;
+    letter-spacing: .06em;
+    transition: background-color .2s, color .2s;
+}
+
+.btn-volver:hover {
+    background-color: white;
+    color: #171717;
+}
+
+/* Confirmación personalizada del carrito */
+.dialogo-carrito {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: min(420px, calc(100% - 32px));
+    max-height: calc(100% - 32px);
+    padding: 2.8rem;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background-color: white;
+    color: #171717;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, .22);
+}
+
+.dialogo-carrito::backdrop {
+    background-color: rgba(0, 0, 0, .55);
+}
+
+.dialogo-carrito h2 {
+    margin: 0 0 1.2rem;
+}
+
+.dialogo-carrito p {
+    line-height: 1.5;
+}
+
+.acciones-dialogo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 1rem;
+    margin-top: 2.4rem;
+}
+
+.acciones-dialogo .btn {
+    font-size: 1.4rem;
+    padding: 1.1rem 1.6rem;
+    border-radius: 6px;
+}
+
+.btn-cancelar {
+    background-color: #f2f2f2;
+    color: #171717;
+    border: 1px solid #ddd;
+}
+
+.btn-confirmar {
+    background-color: #b4232a;
+    color: white;
+}
+
+.btn-confirmar:hover {
+    background-color: #901a20;
+}
+
+@media (max-width: 600px) {
+    .campo-formulario.con-error {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* ANIMACIONES DE BOTONES */
+
+.btn,
+.btn-volver,
+.btn-aumentar,
+.btn-disminuir,
+.btn-eliminar,
+.btn-vaciar,
+.btn-confirmar,
+.btn-cancelar {
+    cursor: pointer;
+    transition: background-color 0.2s ease,
+        filter 0.2s ease,
+        transform 0.15s ease,
+        box-shadow 0.2s ease;
+}
+
+/* CURSOR ENCIMA DEL BOTÓN */
+
+.btn:hover,
+.btn-volver:hover,
+.btn-aumentar:hover,
+.btn-disminuir:hover,
+.btn-eliminar:hover,
+.btn-vaciar:hover,
+.btn-confirmar:hover,
+.btn-cancelar:hover {
+    filter: brightness(1.4);
+    transform: translateY(-2px);
+}
+
+/* BOTÓN PRESIONADO */
+
+.btn:active,
+.btn-volver:active,
+.btn-aumentar:active,
+.btn-disminuir:active,
+.btn-eliminar:active,
+.btn-vaciar:active,
+.btn-confirmar:active,
+.btn-cancelar:active {
+    transform: translateY(2px) scale(0.97);
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}

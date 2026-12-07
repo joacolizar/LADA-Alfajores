@@ -1,0 +1,79 @@
+[
+    {
+        "id": 1,
+        "nombre": "ARMADURA DE ORO",
+        "descripcion": "Relleno de dulce de leche con corazón golosina Ferrero",
+        "precio": 2500,
+        "imagen": "./img/ARMADURA-DE-ORO.jpeg"
+    },
+    {
+        "id": 2,
+        "nombre": "CANTERA DULCE",
+        "descripcion": "Relleno de dulce de leche con corazón de pasta untable tipo Block",
+        "precio": 2500,
+        "imagen": "./img/CANTERA-DULCE.jpeg"
+    },
+    {
+        "id": 3,
+        "nombre": "CUBO MISTERIO",
+        "descripcion": "Relleno de dulce de leche con corazón golosina Marroc",
+        "precio": 2500,
+        "imagen": "./img/CUBO-MISTERIO.jpeg"
+    },
+    {
+        "id": 4,
+        "nombre": "ESFERA DISUELTA",
+        "descripcion": "Relleno de dulce de leche con corazon de pasta untable tipo Bon o Bon",
+        "precio": 2500,
+        "imagen": "./img/ESFERA-DISUELTA.jpeg"
+    },
+    {
+        "id": 5,
+        "nombre": "FUSION PROHIBIDA",
+        "descripcion": "Relleno de dulce de leche con corazon de pasta untable tipo Marroc",
+        "precio": 2500,
+        "imagen": "./img/FUSION-PROHIBIDA.jpeg"
+    },
+    {
+        "id": 6,
+        "nombre": "LUNA ENVUELTA DE CHOCOLATE NEGRO",
+        "descripcion": "Relleno de dulce de leche con corazon de pasta untable tipo Bon o Bon",
+        "precio": 2500,
+        "imagen": "./img/LUNA-ENVUELTA-CHOCONEGRO.jpeg"
+    },
+    {
+        "id": 7,
+        "nombre": "LUNA ENVUELTA DE CHOCOLATE BLANCO",
+        "descripcion": "Relleno de dulce de leche con corazon golosina Bon o bon",
+        "precio": 2500,
+        "imagen": "./img/LUNA-ENVUELTA.jpeg"
+    },
+    {
+        "id": 8,
+        "nombre": "MEDIANOCHE BLANCA",
+        "descripcion": "Relleno de dulce de leche con corazon galletita Oreo",
+        "precio": 2500,
+        "imagen": "./img/MEDIANOCHE-BLANCA.jpeg"
+    },
+    {
+        "id": 9,
+        "nombre": "MISTERIO FUNDIDO",
+        "descripcion": "Relleno de dulce de leche con corazon de pasta untable tipo Mantecol",
+        "precio": 2500,
+        "imagen": "./img/MISTERIO-FUNDIDO.jpeg"
+    },
+    {
+        "id": 10,
+        "nombre": "MUNDO COLOR",
+        "descripcion": "Relleno de dulce de leche con corazon golosina Mini Rocklets",
+        "precio": 2500,
+        "imagen": "./img/MUNDO-COLOR.jpeg"
+    },
+    {
+        "id": 11,
+        "nombre": "SOMBRA DE LECHE",
+        "descripcion": "Relleno de dulce de leche con corazon golosina Kinder",
+        "precio": 2500,
+        "imagen": "./img/SOMBRA-DE-LECHE.jpeg"
+    }
+]

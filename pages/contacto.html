@@ -1,15 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="../CSS/styles.css">
+    <script type="module" src="../JS/contacto.js"></script>
     <title>Lada</title>
 </head>
+
 <body>
-     <header>
-         <div class="container header-inner">
+    <header>
+        <div class="container header-inner">
 
             <div class="div-logo">
                 <a class="logo" href="../index.html">
@@ -20,7 +25,11 @@
             <nav class="header-nav">
                 <ul>
                     <li><a href="../index.html">INICIO</a></li>
-                    <li><a href="./carrito.html">CARRITO</a></li>
+                    <li>
+                        <a href="./carrito.html">
+                            CARRITO (<span id="contador-carrito">0</span>)
+                        </a>
+                    </li>
                     <li><a href="./contacto.html">CONTACTO</a></li>
                 </ul>
             </nav>
@@ -48,30 +57,34 @@
         </p>
 
 
-        <section class="seccion-contacto"> 
-             <h2 class="titulo-productos text-secondary">CONTACTANOS</h2> 
-             <form class="formulario-contacto"> 
-                 <div class="campo-formulario"> 
-                     <label for="nombre">Nombre completo</label> 
-                     <input type="text" id="nombre" name="nombre" placeholder="Ingresá tu nombre"> 
-                 </div> 
+        <section class="seccion-contacto">
+            <h2 class="titulo-productos text-secondary">CONTACTANOS</h2>
+            <form class="formulario-contacto" id="formulario-contacto" novalidate>
+                <div class="campo-formulario">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ingresá tu nombre">
+                </div>
 
-                 <div class="campo-formulario"> 
-                     <label for="apellido">Apellido</label> 
-                     <input type="text" id="apellido" name="apellido" placeholder="Ingresá tu apellido"> 
-                 </div> 
+                <div class="campo-formulario">
+                    <label for="apellido">Apellido</label>
+                    <input type="text" id="apellido" name="apellido" placeholder="Ingresá tu apellido">
+                </div>
 
-                 <div class="campo-formulario"> 
-                     <label for="email">Mail</label> 
-                     <input type="email" id="email" name="email" placeholder="Ingresá tu mail"> 
-                 </div>
+                <div class="campo-formulario">
+                    <label for="email">Mail</label>
+                    <input type="email" id="email" name="email" placeholder="Ingresá tu mail">
+                </div>
 
-                 <div class="campo-formulario"> 
-                     <label for="mensaje">Mensaje</label> 
-                     <textarea id="mensaje" name="mensaje" rows="6" placeholder="Escribí tu consulta, reclamo o mensaje"></textarea> 
-                 </div> 
-                 <button type="button" class="btn bg-secondary text-dark"> ENVIAR </button> 
-             </form> 
+                <div class="campo-formulario">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="6"
+                        placeholder="Escribí tu consulta, reclamo o mensaje"></textarea>
+                </div>
+                <p id="estado-formulario" class="estado-formulario" role="status"></p>
+                <button type="submit" class="btn bg-secondary text-dark">
+                    ENVIAR
+                </button>
+            </form>
         </section>
     </main>
 
@@ -82,6 +95,4 @@
 
 </body>
 
-</html>
-</body>
 </html>

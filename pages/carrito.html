@@ -1,11 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="../CSS/styles.css">
+    <script type="module" src="../JS/carrito.js"></script>
     <title>Lada</title>
 </head>
 
@@ -23,7 +26,11 @@
             <nav class="header-nav">
                 <ul>
                     <li><a href="../index.html">INICIO</a></li>
-                    <li><a href="./carrito.html">CARRITO</a></li>
+                    <li>
+                        <a href="./carrito.html">
+                            CARRITO (<span id="contador-carrito">0</span>)
+                        </a>
+                    </li>
                     <li><a href="./contacto.html">CONTACTO</a></li>
                 </ul>
             </nav>
@@ -36,15 +43,26 @@
 
         <h1 class="titulo-home text-secondary">MI CARRITO</h1>
 
-        <div class="carrito-vacio">
+        <div class="carrito-vacio" id="contenedor-carrito">
             <p>Tu carrito está vacío.</p>
 
-            <a href="../index.html" class="btn bg-secondary text-dark">
+            <a href="../index.html" class="btn btn-volver">
                 VOLVER A LA TIENDA
             </a>
         </div>
 
     </main>
+
+    <dialog id="dialogo-carrito" class="dialogo-carrito" aria-labelledby="titulo-dialogo" aria-describedby="mensaje-dialogo">
+        <form method="dialog">
+            <h2 id="titulo-dialogo">Confirmar acción</h2>
+            <p id="mensaje-dialogo"></p>
+            <div class="acciones-dialogo">
+                <button class="btn btn-cancelar" value="cancelar" autofocus>Cancelar</button>
+                <button class="btn btn-confirmar" value="confirmar">Eliminar</button>
+            </div>
+        </form>
+    </dialog>
 
 
     <footer class="container">
@@ -53,4 +71,5 @@
     </footer>
 
 </body>
+
 </html>
